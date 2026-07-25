@@ -10,19 +10,14 @@ const About = () => {
   return (
     <section className="max-container">
       <h1 className="head-text">
-        Hello!!! I am <span className="blue-gradient_text">Saji Shahi.</span>
+        Hello!!! I am <span className="blue-gradient_text">Phalaano.</span>
       </h1>
       <div className="mt-5 flex flex-col gap-3 text-slate-500 leading-8">
         <p>
-          A Full Stack Web Developer based in Nepal.
-          <br />
-          Operating under the name{" "}
-          <span className="blue-gradient_text font-semibold text-2xl">
-            BubbleBurstt(BB) studio.
-          </span>
+          A Full Stack Web Developer based in Phalaano.
           <br />
           <span className="font-semibold italic">
-            "Quenching self-curiosity through building apps."
+            "Building apps and Lorem Ipsum."
           </span>
         </p>
       </div>

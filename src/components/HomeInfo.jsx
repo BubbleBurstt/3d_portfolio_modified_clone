@@ -17,13 +17,13 @@ const InfoBox = ({ text, link, btnText }) => (
 const renderContent = {
   1: (
     <h1 className="sm: text-xl sm: leading-snug text-center neo-brutalism-blue py-4 px-8 text-white mx-5">
-      Namaste! 🙏 Welcome to <span className="font-bold"> BB Studio </span>
+      Welcome to <span className="font-bold"> Phalaano Phalaano. </span>
       <br /> A Web App Development Lab.
     </h1>
   ),
   2: (
     <InfoBox
-      text="BB studio makes ASTONISHING Websites."
+      text="Phalaano Phalaano makes beautiful Websites."
       link="/about"
       btnText="Learn More..."
     />
